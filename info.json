@@ -1,0 +1,35 @@
+{
+    "identifier": "io.github.oops418.bob.paddle.ocr",
+    "version": "0.1.0",
+    "category": "ocr",
+    "name": "PaddleOCR",
+    "summary": "基于 PaddleOCR 的 Bob OCR 插件",
+    "icon": "",
+    "author": "oops418",
+    "homepage": "https://github.com/Oops418/bob-plugin-paddle-ocr",
+    "appcast": "",
+    "minBobVersion": "1.20.0",
+    "options": [
+        {
+            "identifier": "model",
+            "type": "text",
+            "title": "model",
+            "textConfig": {
+                "type": "visible",
+                "placeholderText": "PaddleOCR-VL-1.5",
+                "keyWords": [
+                    "PaddleOCR-VL-1.5",
+                    "PP-OCRv5",
+                    "PP-StructureV3"
+                ]
+            },
+            "desc": ""
+        },
+        {
+            "identifier": "token",
+            "type": "text",
+            "title": "token",
+            "desc": ""
+        }
+    ]
+}
