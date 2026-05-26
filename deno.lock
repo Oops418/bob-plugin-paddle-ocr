@@ -200,6 +200,14 @@
       "bin": true
     }
   },
+  "redirects": {
+    "https://esm.sh/gh/Oops418/bob-translate-types@deno": "https://esm.sh/gh/Oops418/bob-translate-types@699f757",
+    "https://esm.sh/gh/Oops418/bob-translate-types@main": "https://esm.sh/gh/Oops418/bob-translate-types@969a6dd"
+  },
+  "remote": {
+    "https://esm.sh/gh/Oops418/bob-translate-types@699f757": "fabf6997a3adf11e45d11e3c4d58d0634ab98f9d72f3116f3694123818ccd457",
+    "https://esm.sh/gh/Oops418/bob-translate-types@969a6dd": "fabf6997a3adf11e45d11e3c4d58d0634ab98f9d72f3116f3694123818ccd457"
+  },
   "workspace": {
     "dependencies": [
       "jsr:@std/assert@1",
