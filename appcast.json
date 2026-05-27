@@ -1,0 +1,13 @@
+{
+  "identifier": "io.github.oops418.bob.paddle.ocr",
+  "versions": [
+    {
+      "version": "1.0.0",
+      "desc": "Release v1.0.0",
+      "sha256": "2f0c4404ee4d906570b5960c83e91e763e3230be26738e00078845fc6cab7c28",
+      "url": "https://github.com/Oops418/bob-plugin-paddle-ocr/releases/download/v1.0.0/bob-plugin-paddle-ocr@1.0.0.bobplugin",
+      "timestamp": 1779848775806,
+      "minBobVersion": "1.20.0"
+    }
+  ]
+}
